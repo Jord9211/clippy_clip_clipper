@@ -1,0 +1,1 @@
+# clippy_clip_clipper
